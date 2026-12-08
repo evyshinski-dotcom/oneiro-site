@@ -2,7 +2,7 @@ window.ONEIRO_CONFIG = {
   env: 'prod',
 
   supabase: {
-    url: 'https://proxy4.ivagulin.dedyn.io/supabase',
+    url: 'https://proxy7.ivagulin.dedyn.io/supabase',
     anonKey: 'sb_publishable_2EoT9T3U_4TOal3RJLzA5g_NTHekBX4'
   },
 
